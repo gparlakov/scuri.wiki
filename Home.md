@@ -2,4 +2,4 @@
 
 For detailed articles see below:
 
-## [Autospy](./Autospy.md)
+## [Autospy](./Autospy)
